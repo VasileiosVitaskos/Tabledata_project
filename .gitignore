@@ -1,0 +1,20 @@
+# competition data, not ours to share: download it from drivendata
+data/
+
+# rebuilt by the scripts
+models/
+submissions/
+catboost_info/
+*.zip
+
+# python and jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# os
+.DS_Store
+Thumbs.db
+desktop.ini
